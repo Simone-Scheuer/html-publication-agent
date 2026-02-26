@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publication Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- ── Left panel: chat ──────────────────────────────────────────── -->
+    <div class="chat-panel">
+      <div class="chat-header">
+        <div class="chat-header-title">
+          <span class="dot"></span>
+          <h1>Publication Agent</h1>
+        </div>
+        <button class="btn-new" id="btn-new">+ New</button>
+      </div>
+
+      <div class="message-list" id="message-list" aria-live="polite"></div>
+
+      <div class="input-area">
+        <textarea
+          id="user-input"
+          placeholder="Describe the publication you want to create, or refine the current one..."
+          rows="3"
+          disabled
+        ></textarea>
+        <div class="input-hint">Ctrl+Enter to send</div>
+        <button id="btn-send" disabled>Generate</button>
+      </div>
+    </div>
+
+    <!-- ── Right panel: preview ──────────────────────────────────────── -->
+    <div class="preview-panel">
+      <div class="preview-toolbar">
+        <span class="preview-label">Live Preview</span>
+        <a id="open-full" href="#" target="_blank" rel="noopener noreferrer">
+          Open full page ↗
+        </a>
+      </div>
+
+      <div class="preview-placeholder" id="preview-placeholder">
+        <div class="placeholder-inner">
+          <div class="placeholder-icon">✦</div>
+          <p>Your generated publication will appear here.</p>
+          <p class="placeholder-sub">Type a prompt in the chat panel to get started.</p>
+        </div>
+      </div>
+
+      <iframe
+        id="preview-iframe"
+        title="Publication preview"
+        sandbox="allow-same-origin allow-scripts"
+        style="display:none"
+      ></iframe>
+    </div>
+
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

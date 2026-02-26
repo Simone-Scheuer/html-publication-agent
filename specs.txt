@@ -1,0 +1,10 @@
+CS 410/510: LLM Agents
+Assignment 3
+The goal of this project is to make an assistant who can create online publications or
+brochures (in HTML) for you. In operation, I might prompt with: “Create an online brochure
+for the City of Portland that highlights some tourist attractions and restaurants.” This should
+create a brochure that contains images in addition to brief descriptions of attractions and
+restaurants. The brochure should be appealing to the eye.
+To do this, I recommend using MCP servers for sub-tasks as a way to make it more modular.
+The description is fairly incomplete. I would ask each team to spend a bit of time on mocking
+up the product before coding.
